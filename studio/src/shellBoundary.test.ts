@@ -247,6 +247,7 @@ describe("Studio entry shell dependency boundary", () => {
       "motion/modelHubs.ts",
       "motion/gemini4Videos.ts",
       "motion/model-hubs/curatedCases.ts",
+      "motion/model-hubs/nanoBanana3Cases.ts",
       "motion/model-hubs/happywanCases.ts",
     ]) {
       expect(exploreGraph.files.has(path.resolve(studioSrcDir, heavyModule)), `ExploreStudios must not statically import ${heavyModule}`).toBe(false);
@@ -260,6 +261,7 @@ describe("Studio entry shell dependency boundary", () => {
       "motion/modelHubs.ts",
       "motion/gemini4Videos.ts",
       "motion/model-hubs/curatedCases.ts",
+      "motion/model-hubs/nanoBanana3Cases.ts",
       "motion/model-hubs/happywanCases.ts",
     ]) {
       expect(homeGraph.files.has(path.resolve(studioSrcDir, heavyModule)), `HomeLanding must not statically import ${heavyModule}`).toBe(false);
@@ -271,6 +273,7 @@ describe("Studio entry shell dependency boundary", () => {
     for (const heavyModule of [
       "motion/modelHubs.ts",
       "motion/model-hubs/curatedCases.ts",
+      "motion/model-hubs/nanoBanana3Cases.ts",
       "motion/model-hubs/happywanCases.ts",
     ]) {
       expect(briefGraph.files.has(path.resolve(studioSrcDir, heavyModule)), `BriefStep must not statically import ${heavyModule}`).toBe(false);
